@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SM Image Compressor - Private, Fast & Free</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Privacy Status Badge -->
+    <div class="privacy-badge">
+        <span class="status-dot"></span>
+        <span>Secure &amp; Local (No Data Leaving Device)</span>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">◈</span>
+            <span class="logo-text">SM Image Compressor</span>
+        </div>
+        <nav class="nav">
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Shrink Your Images, Not Your Standards.</h1>
+            <p class="subheadline">SM Image Compressor uses advanced local processing to reduce file size by up to 90% while keeping your data 100% private. No uploads. No logs. Just results.</p>
+        </div>
+
+        <!-- Upload Area -->
+        <div class="upload-container">
+            <div class="upload-zone" id="dropZone">
+                <div class="upload-icon">⬆</div>
+                <h2>Drop your images here</h2>
+                <p>or click to browse</p>
+                <span class="upload-hint">Max 50MB • JPG, PNG, WebP</span>
+                <input type="file" id="fileInput" multiple accept="image/jpeg,image/png,image/webp" hidden>
+            </div>
+
+            <!-- Compression Options -->
+            <div class="compression-options">
+                <div class="option-group">
+                    <label>Compress: <span id="compressValue">80%</span></label>
+                    <input type="range" id="compressSlider" min="10" max="100" value="80" class="compress-slider">
+                    <div class="slider-labels">
+                        <span>Smallest</span>
+                        <span>Balanced</span>
+                        <span>Best Quality</span>
+                    </div>
+                </div>
+                <div class="option-group">
+                    <label>Output Format</label>
+                    <select id="formatSelect">
+                        <option value="original">Keep Original</option>
+                        <option value="webp">Convert to WebP</option>
+                    </select>
+                </div>
+                <div class="option-group toggle-group">
+                    <label class="toggle">
+                        <input type="checkbox" id="stripMetadata">
+                        <span class="toggle-slider"></span>
+                    </label>
+                    <span>Strip Metadata (EXIF)</span>
+                </div>
+                <button class="compress-btn" id="compressBtn" disabled>Compress Images</button>
+            </div>
+
+            <!-- Results Container -->
+            <div class="results-container" id="resultsContainer"></div>
+        </div>
+    </section>
+
+    <!-- Trust Pillar Quote -->
+    <section class="trust-pillar">
+        <blockquote>
+            "In a world where data is the new currency, your privacy is our priority. At SM Image Compressor, we believe your memories and documents belong to you—and only you. Our 'Zero-Server' technology ensures your files never leave your device."
+        </blockquote>
+        <cite>— SM Commitment to Privacy</cite>
+    </section>
+
+    <!-- Key Features -->
+    <section class="features" id="features">
+        <h2>Why SM Image Compressor?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>2026 Next-Gen Compression</h3>
+                <p>Optimized for WebP and AVIF—the fastest-loading formats for modern websites.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Privacy First (WASM Powered)</h3>
+                <p>Your images are processed in your browser's memory using WebAssembly. We never "see" or store your photos.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌈</div>
+                <h3>Lossless Quality</h3>
+                <p>Shrink your file size without losing the sharpness of your original shot.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📦</div>
+                <h3>Batch Processing</h3>
+                <p>Need to compress 100 images? Just drag them all in. Our tool handles them all at once.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Signals -->
+    <section class="trust-signals">
+        <h2>Privacy Shield</h2>
+        <div class="signals-grid">
+            <div class="signal-item">
+                <span class="check">✓</span>
+                <span>100% GDPR &amp; CCPA Compliant</span>
+            </div>
+            <div class="signal-item">
+                <span class="check">✓</span>
+                <span>No Account Required</span>
+            </div>
+            <div class="signal-item">
+                <span class="check">✓</span>
+                <span>Files auto-deleted from browser cache upon closing tab</span>
+            </div>
+            <div class="signal-item">
+                <span class="check">✓</span>
+                <span>SSL Encrypted (HTTPS)</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Select</h3>
+                <p>Drag your images into the secure SM workspace.</p>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Optimize</h3>
+                <p>Our local engine shrinks the file size instantly using your browser's power.</p>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Save</h3>
+                <p>Download your optimized images.</p>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Wipe</h3>
+                <p>Once you close the tab, all session data is permanently cleared from memory.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <h2>Transparency FAQ</h2>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h3>Where do my images go?</h3>
+                <p>Nowhere. SM Image Compressor runs entirely in your browser. Unlike other online tools, we don't upload your data to a remote server. You can even use this tool offline!</p>
+            </div>
+            <div class="faq-item">
+                <h3>Why should I trust SM over other online compressors?</h3>
+                <p>Most free compressors save a copy of your image on their server to "train AI" or sell data. SM Image Compressor is different. You can literally disconnect your internet after the page loads, and the compressor will still work. That is the ultimate proof that your files stay with you.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Do you store any metadata?</h3>
+                <p>No. We offer an optional toggle to "Strip Metadata" (EXIF data) to further protect your privacy by removing GPS locations and camera details from your photos before you share them online.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <footer class="footer">
+        <h2>Ready to optimize?</h2>
+        <button class="cta-btn" onclick="document.getElementById('dropZone').scrollIntoView({behavior: 'smooth'})">Launch Secure Compressor</button>
+        <p class="footer-note">Free forever. No registration. No tracking.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
